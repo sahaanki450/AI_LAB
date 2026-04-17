@@ -52,3 +52,4 @@ Once you have the project running, these prompts work well with the kit loaded:
 - "Use ai-kit/02-architecture.md to explain where [X logic] should live"
 - "Set up the auth flow following ai-kit/04-auth-setup.md"
 # AI-Kit
+# AI-Kit
